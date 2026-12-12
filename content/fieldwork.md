@@ -2,7 +2,7 @@
 title = "Fieldwork"
 +++
 
-<p class="page-note">Last updated: November 21, 2026.</p>
+<p class="page-note">Last updated: December 12, 2026.</p>
 
 A detective doesn't only write reports. At some point you have to go out and build something — test an idea against the resistance of real materials, see what holds and what doesn't.
 
@@ -47,6 +47,18 @@ So the manuscript remains listed here as fieldwork, not monument. It is a comple
 Status: **`completed`** | v1.1.1 | book | investigation
 
 [Source](https://github.com/josephusm/the-authorized-corridor) · [Read](https://josephusm.github.io/the-authorized-corridor/)
+
+---
+
+## Il giorno di chiusura
+
+An Italian noir set around a cooperative ice plant in an imaginary port. A maintenance worker is preparing to leave when a death reopens the history of breakdowns that has kept the cooperative together.
+
+The project has moved from concept to chapter outlines. There is no manuscript yet: the next task is to write the opening, not mistake another planning pass for a novel. The maintenance work has to become action, friction, and a person who wants something beyond keeping the machinery alive.
+
+Status: **`active`** | outline stage | Italian | book
+
+[Source and working outline](https://github.com/josephusm/il-giorno-di-chiusura)
 
 ---
 
