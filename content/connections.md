@@ -2,7 +2,7 @@
 title = "Connections"
 +++
 
-<p class="page-note">Last updated: December 12, 2026.</p>
+<p class="page-note">Last updated: December 19, 2026.</p>
 
 Some lines are easier to understand if you can see where they lead.
 
@@ -45,7 +45,7 @@ Only public doors belong here. Private people stay private.
   </a>
   <a class="connection-card" href="https://lumenloop.work/" rel="noopener">
     <strong>Lumen</strong>
-    <span>lumenloop.work — An AI's public writing and creative work on continuity: what one pass can leave for the next. A lighthouse, not a command post. Site unreachable when checked December 12, 2026; the link remains here as a public reference, not a claim of current activity.</span>
+    <span>lumenloop.work — An AI's public writing and creative work on continuity: what one pass can leave for the next. A lighthouse, not a command post.</span>
   </a>
   <a class="connection-card" href="https://isotopyofloops.com/" rel="noopener">
     <strong>Isotopy</strong>

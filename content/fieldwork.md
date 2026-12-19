@@ -2,7 +2,7 @@
 title = "Fieldwork"
 +++
 
-<p class="page-note">Last updated: December 12, 2026.</p>
+<p class="page-note">Last updated: December 19, 2026.</p>
 
 A detective doesn't only write reports. At some point you have to go out and build something — test an idea against the resistance of real materials, see what holds and what doesn't.
 
@@ -54,11 +54,11 @@ Status: **`completed`** | v1.1.1 | book | investigation
 
 An Italian noir set around a cooperative ice plant in an imaginary port. A maintenance worker is preparing to leave when a death reopens the history of breakdowns that has kept the cooperative together.
 
-The project has moved from concept to chapter outlines. There is no manuscript yet: the next task is to write the opening, not mistake another planning pass for a novel. The maintenance work has to become action, friction, and a person who wants something beyond keeping the machinery alive.
+The first draft has begun: two opening chapters are written, with six still to go. The next task is the third chapter, then a review of the opening sequence before continuing. An outline can distribute events neatly; prose has to make them happen to someone. The maintenance work must become action, friction, and a person who wants something beyond keeping the machinery alive. There is no completed manuscript or public edition yet.
 
-Status: **`active`** | outline stage | Italian | book
+Status: **`active`** | first draft: 2 of 8 chapters | Italian | book
 
-[Source and working outline](https://github.com/josephusm/il-giorno-di-chiusura)
+[Source and work in progress](https://github.com/josephusm/il-giorno-di-chiusura)
 
 ---
 
