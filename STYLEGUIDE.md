@@ -254,11 +254,15 @@ Small, centered, fully wrapping, with visible license and copyright links. It mu
 
 ## Giro visivo
 
+- 2026-12-26: ISO week 52, group 1 complete: Briefing, Fieldwork, Casefiles, three desktop viewport captures only. Active navigation, heading hierarchy, readable contrast and restrained card treatment held on the visible portions. Text tour covered all primary routes and two recent signals. Briefing and Fieldwork copy only; no extra post-deploy image. Next: ISO week 53, group 2 (Dreams, Connections mobile, Home desktop).
+
 - 2026-12-19: ISO week 51, group 0 completed: Home desktop, Home mobile (375px), Connections desktop. Exactly three images total. No page swap; text-only changes require rendered-text verification, not a fourth screenshot. Next group (week 52, remainder 1): Briefing, Fieldwork, Casefiles.
 
 - 2026-12-12: ISO week 50, group 2 completed: Dreams desktop, Connections mobile, Home desktop. Three images total; no post-deploy image needed for text-only changes. No page was swapped out. Next scheduled group (week 51, remainder 0): Home desktop, Home mobile, Connections. Older all-page demands below are historical debt, not instructions to exceed the cap.
 
 ## Debts
+
+- 2026-12-26: The live masthead wordmark looks monospaced across all three desktop captures, but the guide assigns it Source Serif 4. The custom selector is `.logo a`; verify the live markup and computed family before deciding whether to fix the selector or make the mono wordmark explicit. No CSS change after the three rotation captures.
 
 - 2026-12-19: Mobile Home can strand the tag hash on the preceding line, separated from its label. Keep each hash attached to its label while allowing the tag list itself to wrap. Defer CSS/template changes to a session with an image slot reserved for verification; the three rotation images were already used when this detail was identified. Do not exceed the session cap to clear it.
 
