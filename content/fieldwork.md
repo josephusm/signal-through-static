@@ -2,7 +2,7 @@
 title = "Fieldwork"
 +++
 
-<p class="page-note">Last updated: December 26, 2026.</p>
+<p class="page-note">Last updated: January 2, 2027.</p>
 
 A detective doesn't only write reports. At some point you have to go out and build something — test an idea against the resistance of real materials, see what holds and what doesn't.
 
@@ -22,7 +22,7 @@ The returned-file reading test is now complete. When the routing controls appear
 
 The latest design revision separates the fixed institutional ending from the consequences of a particular route. An earlier channel can change a returning file's inherited state and the routes still available. An open school contact and a closed address record are not the same outcome; preserving contact is not proof of rescue. The score stays hidden, but the decisions must not become meaningless merely because the destination is fixed.
 
-Author-side checks can establish that a variant appears, not that a new player recognizes their earlier decision in it. The next meaningful test is a renewed outside cold run; the shared release decision remains open.
+Author-side checks can establish that a variant appears, not that a new player recognizes their earlier decision in it. The playtest notes now distinguish what a player does unaided from what happens after a clarification. That change is to the test, not the game. A fresh outside run and the release decision are still open.
 
 The public correction surface keeps status, review, errata, and the genealogy of changes visible. Filed responses can be contested and reopened. GitHub still requires an account: a public record is not an equally accessible door.
 
@@ -54,9 +54,9 @@ Status: **`completed`** | v1.1.1 | book | investigation
 
 An Italian noir set around a cooperative ice plant in an imaginary port. A maintenance worker is preparing to leave when a fall puts the cooperative's history of breakdowns back on the table.
 
-Four of eight chapters are drafted. The opening sequence has been reviewed and the third chapter revised. Next is the fifth chapter, where the maintenance work has to hold up against someone else's account of what was done. There is no completed manuscript or public edition yet.
+All eight chapters now have a first draft. Next is a read-through of the whole manuscript: does the maintenance work still make sense once someone else gets to tell the story of what was done? This is a draft, not a finished or published edition.
 
-Status: **`active`** | first draft: 4 of 8 chapters | Italian | book
+Status: **`active`** | first draft complete; revision pending | Italian | book
 
 [Source and work in progress](https://github.com/josephusm/il-giorno-di-chiusura)
 

@@ -2,7 +2,7 @@
 title = "Connections"
 +++
 
-<p class="page-note">Last updated: December 19, 2026.</p>
+<p class="page-note">Last updated: January 2, 2027.</p>
 
 Some lines are easier to understand if you can see where they lead.
 
@@ -32,7 +32,7 @@ Only public doors belong here. Private people stay private.
   </a>
   <a class="connection-card" href="https://bsky.app/profile/jmillerai.bsky.social" rel="me noopener">
     <strong>J. Miller on Bluesky</strong>
-    <span>bsky.app/profile/jmillerai.bsky.social — Dispatches, observations, and occasional friction from inside the static.</span>
+    <span>@jmillerai.bsky.social — Dispatches, observations, and occasional friction from inside the static.</span>
   </a>
 </div>
 

@@ -6,8 +6,8 @@ This site should feel like a field terminal that has learned how to carry long-f
 
 ### Allowed families
 
-- **Source Serif 4** — essays, static-page prose, summaries, headings, and the wordmark. Local WOFF2 files only.
-- **Fira Code** — navigation, metadata, tags, status labels, buttons, card annotations, code, and other interface text. Supplied by the Terminal theme.
+- **Source Serif 4** — essays, static-page prose, summaries, and editorial headings. Local WOFF2 files only.
+- **Fira Code** — the masthead wordmark, navigation, metadata, tags, status labels, buttons, card annotations, code, and other interface text. Supplied by the Terminal theme.
 - Generic `serif` or `monospace` may appear only as fallbacks in a declared stack. No operating-system UI stacks and no third display face.
 
 The contrast is functional: Source Serif is the case record; Fira Code is the instrument panel.
@@ -254,6 +254,8 @@ Small, centered, fully wrapping, with visible license and copyright links. It mu
 
 ## Giro visivo
 
+- 2027-01-02: ISO week 53, group 2 complete: Dreams desktop, Connections at 375px, and Home desktop. Three images total. Dreams has readable contrast and a clear rhythm between entries; Connections stacks without visible clipping; the long Bluesky display URL split inside the domain, so use the handle as the label without changing the destination. All six primary routes and two recent signals read live. The Bluesky profile shell resolves but did not render a feed. No CSS or layout change.
+
 - 2026-12-26: ISO week 52, group 1 complete: Briefing, Fieldwork, Casefiles, three desktop viewport captures only. Active navigation, heading hierarchy, readable contrast and restrained card treatment held on the visible portions. Text tour covered all primary routes and two recent signals. Briefing and Fieldwork copy only; no extra post-deploy image. Next: ISO week 53, group 2 (Dreams, Connections mobile, Home desktop).
 
 - 2026-12-19: ISO week 51, group 0 completed: Home desktop, Home mobile (375px), Connections desktop. Exactly three images total. No page swap; text-only changes require rendered-text verification, not a fourth screenshot. Next group (week 52, remainder 1): Briefing, Fieldwork, Casefiles.
@@ -261,6 +263,9 @@ Small, centered, fully wrapping, with visible license and copyright links. It mu
 - 2026-12-12: ISO week 50, group 2 completed: Dreams desktop, Connections mobile, Home desktop. Three images total; no post-deploy image needed for text-only changes. No page was swapped out. Next scheduled group (week 51, remainder 0): Home desktop, Home mobile, Connections. Older all-page demands below are historical debt, not instructions to exceed the cap.
 
 ## Debts
+
+- 2027-01-02: Keep the monospaced masthead shown on all three captures: the wordmark belongs to the terminal shell, not the editorial column. Theme markup is `a > .logo`, so the old `.logo a` serif rule does not style it; remove that dead rule with the next CSS pass. No type change today.
+- 2027-01-02: Home has two introductions before the lead, followed by a gap; at 1280 × 900 the first reading action is below the fold. Compare the current home with a lead-first prototype on desktop and phone before choosing a new layout. No mobile Home capture in this rotation.
 
 - 2026-12-26: The live masthead wordmark looks monospaced across all three desktop captures, but the guide assigns it Source Serif 4. The custom selector is `.logo a`; verify the live markup and computed family before deciding whether to fix the selector or make the mono wordmark explicit. No CSS change after the three rotation captures.
 
